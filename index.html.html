@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BOX Express Auto Center</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Poppins', sans-serif; background: #0a0014; color: #fff; }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      background: #0b0606;
+      position: fixed;
+      width: 100%;
+      z-index: 1000;
+    }
+    #contato {
+  text-align: center;
+}
+
+    header img { height: 55px; }
+
+    nav a {
+      color: #fff;
+      margin-left: 20px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    nav a:hover { color: #000; }
+
+    /* HERO CENTRALIZADO */
+    .hero {
+      height: 100vh;
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('banner.jpg');
+      background-size: cover;
+      background-position: center;
+
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+
+      padding-top: 80px; /* compensa o menu */
+    }
+    .reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.review-card {
+  background: #140022;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.review-card:hover {
+  transform: translateY(-10px);
+  background: #1c0033;
+}
+
+.stars {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.review-card span {
+  display: block;
+  margin-top: 10px;
+  font-size: 0.9rem;
+  opacity: 0.7;
+}
+
+    .hero h1 { font-size: 3rem; margin-bottom: 20px; }
+    .hero p { margin-bottom: 25px; }
+
+    .btn {
+      background: #ff2b2b;
+      padding: 12px 25px;
+      border-radius: 30px;
+      text-decoration: none;
+      color: #fff;
+      transition: 0.3s;
+    }
+
+    .btn:hover { background: #cc0000; transform: scale(1.05); }
+
+    section { padding: 80px 40px; }
+
+    h2 { margin-bottom: 30px; text-align: center; }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #140022;
+      padding: 25px;
+      border-radius: 12px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      background: #1c0033;
+    }
+
+    .about {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+      align-items: center;
+    }
+
+    .about img { width: 100%; border-radius: 12px; }
+
+    .reviews {
+      background: linear-gradient(45deg, #6a00ff, #ff2b2b);
+      padding: 30px;
+      border-radius: 12px;
+    }
+
+    .review { margin-bottom: 20px; }
+
+    footer {
+      background: #000;
+      padding: 30px;
+      text-align: center;
+    }
+
+    .whatsapp {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25d366;
+      padding: 15px;
+      border-radius: 50%;
+      color: #fff;
+      text-decoration: none;
+      font-size: 20px;
+    }
+
+    @media(max-width: 768px) {
+      .about { grid-template-columns: 1fr; }
+      .hero h1 { font-size: 2rem; }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <img src="logo.png.png" alt="BOX Express">
+  <nav>
+    <a href="#">Início</a>
+    <a href="#servicos">Serviços</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#avaliacoes">Avaliações</a>
+    <a href="#contato">Contato</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div>
+    <h1>SEU CARRO MERECE O MELHOR</h1>
+    <p>Qualidade, rapidez e confiança em cada serviço</p>
+    <a href="https://wa.me/5592994949292" class="btn">Agendar pelo WhatsApp</a>
+  </div>
+</section>
+
+<section id="servicos">
+  <h2>SERVIÇOS</h2>
+  <div class="services">
+    <div class="card">
+      <h3>Diagnóstico completo</h3>
+      <p>Equipamentos modernos e análise precisa.</p>
+    </div>
+
+    <div class="card">
+      <h3>Revisão geral</h3>
+      <p>Manutenção preventiva e corretiva.</p>
+    </div>
+
+    <div class="card">
+      <h3>Troca de peças</h3>
+      <p>Peças originais com garantia.</p>
+    </div>
+
+    <div class="card">
+      <h3>Freios e suspensão</h3>
+      <p>Segurança e estabilidade para seu veículo.</p>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="sobre">
+  <div>
+    <h2>SOBRE A BOX Express</h2>
+    <p>Somos referência em mecânica automotiva em Manaus, oferecendo serviços com alto padrão de qualidade, tecnologia avançada e total transparência. 
+Nossa equipe é especializada e comprometida em garantir segurança, desempenho e confiança para o seu veículo.
+Aqui, seu carro recebe um atendimento profissional, rápido e com garantia de excelência.</p>
+  </div>
+  <img src="oficina.jpg.png" alt="Oficina">
+</section>
+
+<section id="avaliacoes">
+  <h2>Avaliações</h2>
+
+  <div class="reviews-grid">
+
+    <div class="review-card">
+      <p class="stars">⭐⭐⭐⭐⭐</p>
+      <p>"Serviço rápido e atendimento top!"</p>
+      <span>— Ana Clara</span>
+    </div>
+
+    <div class="review-card">
+      <p class="stars">⭐⭐⭐⭐⭐</p>
+      <p>"Meu carro ficou perfeito."</p>
+      <span>— João Marcos</span>
+    </div>
+
+    <div class="review-card">
+      <p class="stars">⭐⭐⭐⭐⭐</p>
+      <p>"Ambiente organizado e profissional."</p>
+      <span>— Jose Correia</span>
+    </div>
+
+  </div>
+</section>
+
+<section id="contato">
+  <h2>Contato</h2>
+  <p>📍 Av. Castelo Branco, 1847 - Manaus</p>
+  <p>📞 (92) 99494-9292</p>
+  <p>🕒 Segunda a Sábado - 08:00 às 18:00</p>
+</section>
+
+<footer>
+  <p>© 2026 BOX Express Auto Center</p>
+</footer>
+
+<a href="https://wa.me/5592994949292" clas
